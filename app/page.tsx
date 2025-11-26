@@ -23,7 +23,7 @@ export default function FormPrincipal() {
         {/* Foto */}
          <div className="w-28 h-28 bg-gray-200 rounded-full overflow-hidden">
             <img
-              src="/img.png"
+              src="./img.png"
               alt="Foto"
               className="w-full h-full object-cover"
             />
